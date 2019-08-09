@@ -1,0 +1,6 @@
+# Due Date: Thursday, August 29th by 12noon  
+  
+**Example Entry**  
+(Dr. Herr- @drherr)  
+"This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
+I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.

@@ -5,6 +5,9 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
+(Robert Pernell- @bobbyfunks)
+"Unlike developing areas of Italy or Flanders, where wealth sprang from industry and commerce, in Christian Spain it came from war or threat of war.  Compounding the problem, money was used to buy land or more weapons rather than for economic development." (p. 75 first paragraph)
+
 
 **Abigail Noll @alsoarushin-spy
   “Nor did the Moors lust for unconquered parts of “Spain” because no such place existed.” (p. 74)

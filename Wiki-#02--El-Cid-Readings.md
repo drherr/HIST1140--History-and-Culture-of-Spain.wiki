@@ -5,7 +5,7 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ***********
-(Noah Mckruit, njm87)
+(Noah Mckruit, njm87)  
 "But it is peculiarly difficult, in the case of the Cid, to disentangle history from myth." (Intro p.4).
 
 I chose this sentence because it represents the story of how El Cid is thought of throughout Spain. El Cid became a sort of mythical figure to Spaniards as a kind of hero. Because of this, as well as the complications involved in looking so far into the past at a specific individual, it is hard to tell who El Cid actually was as a person. We do know, however, that he was at least a real person. The story of El Cid became a beacon for Spaniards to rally behind, especially during difficult times, which helped to embellish the type of person that he was. This altered the tellings of the man himself into a more mythical figure, which leads us to what the readings are.

@@ -5,6 +5,11 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ***********
+(Noah Mckruit, njm87)
+"But it is peculiarly difficult, in the case of the Cid, to disentangle history from myth." (Intro p.4).
+
+I chose this sentence because it represents the story of how El Cid is thought of throughout Spain. El Cid became a sort of mythical figure to Spaniards as a kind of hero. Because of this, as well as the complications involved in looking so far into the past at a specific individual, it is hard to tell who El Cid actually was as a person. We do know, however, that he was at least a real person. The story of El Cid became a beacon for Spaniards to rally behind, especially during difficult times, which helped to embellish the type of person that he was. This altered the tellings of the man himself into a more mythical figure, which leads us to what the readings are.
+From what I gathered from these readings is that El Cid was a normal enough man, born into some form of aristocracy, whose family had some connection to the ruling family at the time. This normal man had done some rather remarkable things in war which got people’s attention. Over time, this normal man became something more, something that embodied the culture of Spain at the time. And, even though El Cid is such a legendary figure in Spain, he is rarely spoken about when talking about medieval Europe. You hear about figures such as King Arthur talked about in the same way, but by more people even though King Arthur’s existence is debated by historians today.
 
 **Brandon Brown | @17brownb**
 "The historian of the eleventh century is inescapably constrained by his sources which with a very few exceptions portray their subjects with a stiff, wooden flatness that allows no display of idiosyncrasy. Eleventh century people are as formalized in the written sources as they are in the Bayeux Tapestry. We possess no personal, informal documents about the Cid. We shall never know [what]... we might like to know about him as a personality." (pp. 6, _El Cid_ Intro)

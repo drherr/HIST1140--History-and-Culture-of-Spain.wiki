@@ -1,4 +1,4 @@
-# Due Date: Tuesday, September 19th by 12noon 
+# Due Date: Tuesday, September 17th by 12noon 
   
 **Example Entry**  
 (Dr. Herr- @drherr)  

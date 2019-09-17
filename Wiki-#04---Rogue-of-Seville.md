@@ -5,6 +5,11 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 *************************
+**Anthony Lacunza - @aj11x7**
+“But I do not understand these difficulties between two people who adore each other. Why not get married and solve the whole problem?” (pg. 94 – Ripio)
+	I chose this quote for a few reasons, the first reason is more-so the play’s statement, as this is as true a statement about love in a play as love can get. Love is complicated, it is currently, and seeing that this play was written in the 1600s, it hasn’t changed. We learn a lot about what people did, what happened, and the consequences of each outcome and what drove to be afterwards, but in terms of these people’s personalities, we don’t learn as much as we would like. This quote, granted it is a play written to entertain, might actually give us a slight idea of people’s actions and personalities, as most plays do depict real life in some way. The second reason is that this quote gives me an idea of how love might work in the 1600s. Two nobles of higher status love each other, but do nothing about it, telling me that there might be something more to it, granted still that this is just a play, but an idea in a play that might be based off of current life in that time. The third and final reason I chose this quote is the logical way of thinking. The author of the play could have put that in on purpose, as it is not needed but does raise the question of why not. History in Spain can be confusing, as I sometimes wonder why something is the way it is or why it happens as it does. This raises the question of logic, and if it exists, or did the people ignore it and function based off of the status quo.
+********
+
 Noah Mckruit, @njm87    
 “Don Juan: Why not? You expect a change? You know me better.” (p. 95)
 

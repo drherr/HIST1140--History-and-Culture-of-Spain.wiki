@@ -5,6 +5,11 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 *******
+Jojo France (jfrance10)
+"What really inspired outrage, though, was the fact that a number of Spain's new rich owed their wealth to straightforward graft; civil servants who had accepted bribes in return for awarding public contracts, elected representatives who had managed to divert public funds into their own pockets"
+
+This is clearly a huge case of corruption. All of these things really did contribute to the economy blowing up. Except fo elated officials diverting public funds into their own pockets. I don't understand how this was happening and the economy was still thriving. It is interesting to see that the countries economic fortune was due to all of this corruption. It makes me wonder if the economy would've seen such a sudden and abrupt change if it weren't for these things. In my opinion I don't think it would be possible. This was such a huge economic change that there had to be something to make it blow up the way that it did. Something had to be different in this case than in all the other cases where a country looks for an economic boom. It also makes you think about if every economic boom had its fair share of corruption.
+*******
 Noah Mckruit (@njm87)
 “Almost everyday, it seemed, the press carried new allegations of corruption.” (p. 65)
 

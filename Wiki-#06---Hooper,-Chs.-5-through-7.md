@@ -5,6 +5,12 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 *******
+  Abigail Noll (@alsoarushin-spy)
+  
+“What made Spain’s eighties boom exceptional, and more entertaining than in many other countries, was the degree to which serious money became associated with style, glamour, and ultimately, scandal.” (Chapter 5, p. 53 kindle version) 
+  
+We spoke a bit about this in class, but it is extremely interesting to me for several reasons we did not touch on I wanted to mention here.  Firstly, I think America has a certain level of this culture today, but it is a very modern phenomenon.  While wealth and the lives of the wealthy have always been popular tabloid topics, what is being described in this chapter as Spanish entertainment has more in common with modern reality television or youtube drama channels than tabloids from the time.  Modern Spanish history contains a series of odd developments that I think it would be beneficial for cultural anthropologists to examine as there are so many oddities to it.  Hooper offers previous poverty as an explanation for this new obsession with wealth, but I do not exactly buy this as there is not a similar obsession with the lives of the rich and famous in other nations that have come from poverty to prosperity.  The only country I can think of that experience a similar jump through time would be Japan.  The nature of the previous regimes and the remaining cultural values of the people are so wildly different that this comparison is essentially rendered useless, which appears to be a common theme with Spain.  Still, there is a limit to the amount of scandal people are willing to endure.  Millionaires ruining their careers over affairs is generally funny to people, politicians doing the same is not.  Part of me wonders if the corrupt politicians of Spain thought they could perhaps ignore any consequences to their actions if they were silly enough about it.  Pity they were fools and not actual clowns then, otherwise that could have worked.
+*****
 Jojo France (jfrance10)
 "What really inspired outrage, though, was the fact that a number of Spain's new rich owed their wealth to straightforward graft; civil servants who had accepted bribes in return for awarding public contracts, elected representatives who had managed to divert public funds into their own pockets"
 

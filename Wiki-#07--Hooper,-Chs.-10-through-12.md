@@ -4,6 +4,13 @@
 (Dr. Herr- @drherr)  
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
+****
+Abigail Noll (@alsoarushin-spy)
+  
+“The legislation altered the civil marriage ceremony so that it now includes an undertaking by the groom to do his share.  And if he does not then, if the marriage fails, it will count against him in the divorce court.”  (Chapter 10, p. 132)
+  
+I think I have identified a theme in Spanish social politics.  The Spanish people get an idea they wish to implement in their society.  They look to their European neighbors, and they attempt to take notes on the outcome of implementing this social change.  And then they attempt to push forward to the end product because that’s what they took notes on and not the means to the end.  This sentence is a good example of that.  Solving complex social issues with government legislation without a corresponding social movement is not a smart idea.  Laws rely on a willingness to enforce them as well as an ability to.  Hooper does not mention this in his chapter, because it is beyond the scope of his book, but the law appears to be essentially useless due to how difficult it would be to prove that the husband did not do enough chores.  I understand the intention, but the fact is that this change only applies to civil marriages and applies another element of he said she said to an aspect of law already weighed down by it does not aid women’s equality in a meaningful way.  I also find it troubling the court decided to enact a binding contract over household chores of all things by adding a specific clause to marriage vows over it.  Convincing men to do chores is not something the government seems capable of doing, even if it will count against him in divorce court.  That assumes the women would divorce him for not doing chores, and this chapter seems to indicate the chances of her finding someone better are slim to none.
+******
 
 Robert Pernell (@bobbyfunks)
 ” Adultery by a woman was a crime whatever the circumstances, but adultery by a man only constituted an offence if he committed it in the family home, or if he was living with his mistress, or if his adulterous behavior was public knowledge.” (p.126, Men and Women: Machismo Meltdown)

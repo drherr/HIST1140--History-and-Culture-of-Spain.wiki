@@ -5,6 +5,12 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******
+Jojo France (jfrance10)
+
+"One sixteenth century Sicilian author was convinced that the Basques strange tongue enabled them to communicate with the monsters of the deep."
+
+This is a very strange thought to me. If this Sicilian author really thought this was the case then the language of euskera must sound very unique and different than any others. After researching a listening to this language I think that esker doesn't sound that much different but there are some words that sound very strange. Also, as ridiculous as it sounds I sort of agree with this author. Words like "Pinpilinpauxa" which is how you say butterfly. According to my research as well, the Basque people came up with over 100 ways to say butterfly at first which just proves how complex this language can be. It is also one of the oldest spoken languages which makes more sense as to why the Basque people want to keep their own language. They have a very important sense of nationality and want to keep things they identify with. They believe that they have such deep roots and don't want to change for Spain, they simply want to remain Basque like they have for years.
+******
 Noah Mckruit (@njm87)
 
 “A gene map of Europe completed by Professor Luigi Luca Cavalli-Sforza of Stanford University, California, showed the genetic make-up of the Basques to be very different from that of their neighbours, although boundaries were more blurred to the north, in France, than they were to the south, in Spain.” (p. 235).

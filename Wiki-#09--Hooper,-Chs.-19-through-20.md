@@ -5,6 +5,12 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 *******
+Abigail Noll (@alsoarushin-spy)
+  “Indeed, the Galician peasantry had until the twentieth century to pay feudal dues called foros- long after other such medieval legacies had disappeared from the rest of the country.” (Ch. 19 p. 267)
+  
+This entire chapter seems to be Spain progressing towards a better future and oh no wait we forgot about Galicia oh no someone go pick them up and toss them back on the truck.   I picked this sentence because it summed up just how forgotten the Galician people were.  I happen to think this is a trend in politics, as it is common to see politicians forgetting the poorer regions in favor to please the richer ones to benefit themselves.  That being said there are two things I was surprised by here.  Firstly, there is a lack of animosity towards Galacians in this chapter.  The other regions seem to understand why they are distrustful, and why they have migrated throughout their history.  Secondly, that while Franco is a Galician, he is not thought of as such.  That might seem a bit strange a sticking point due to Franco’s strong centrist stance defining his political regime, but had Spain not seemingly collectively agreed to forget about the horrors of Franco, his home could have been as easy target for angry Spaniards.  There is a distinct lack of hostility to Galacia’s poverty that I am unused to seeing.  It seems that Spain understands they have a horrid history that has led up to this point in a way that say, Eastern Germany, is not afforded.  Another day another oddity in Spain I suppose.
+
+*****
 Noah Mckruit (@njm87)
 
 “In the rest of Spain, the procedure was the reverse: Madrid collected the taxes and gave to the regional administrations what they were reckoned to need.” (p. 274).

@@ -5,6 +5,13 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 *******
+
+Anthony Lacunza ~@aj11x7
+
+“Many Basques, including leading figures in the arts, fiercely opposed the establishment of this outpost of one of America’s leading cultural institutions, seeing it in a form of US imperialism.” (pg. 377)
+	Frank Gehry, American born architect, which whom is famous for not one but well over dozens of works is known to be one of the top architects of his time. To have a building with such a creator behind it is a big deal, as it creates a certain finesse in society, one that the locals can be proud to call it part of their community. This is where the controversy comes into effect, as society has an issue with an American despite of the circumstances and how it can benefit the cultural changes in Spain. This is a unique situation once reading more into the fact that the main issue is the US. Art in general, is a force to have no boundaries, the free art that follows these rules are known to be the best of art, and despite architecture being a constructive line of work, it is often referred to as art as well. Apart from art, the museum Gehry designed is a symbol of two things, the shift in culture and the modernization in society and art. Despite the disagreement in the Spanish society that vouched against an American creating a US work of art in Spain, the project went through and the results after all the issues brought appraisal. The museum and its modern twist in an area that has been terrorist stricken, flipped it into a tourist hotspot. Not to shortly after, institutions in art started to expand in numbers, I which the museum that Gehry created could have influenced this shift, as when a region is showered in tourism, often is followed by money and opportunity.
+
+*******
 (Brad Thomas @BMT45)
 "The achievements of Spanish Cinema are perhaps the best evidence that Spain is beginning to recover the extraordinary standing it once enjoyed in the arts." pg. 399
 

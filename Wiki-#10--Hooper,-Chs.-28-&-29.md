@@ -25,5 +25,5 @@ Jojo France @jfrance10
 
 "For the first time in Spain authors started to be seen as celebrities" (pg. 404)
 
-I chose this quote because it seems to show what Spain had come to. Post Franco things seemed to become more exciting for all people. Seeing authors as celebrities is such a good thing for Spain as a whole. Later it says that authorship changed from being a hobby and was a profession. Spain having more professional authors helps their culture grown. Havin more great Spanish writings improves their history because writings never die. 
+I chose this quote because it seems to show what Spain had come to. Post Franco things seemed to become more exciting for all people. Seeing authors as celebrities is such a good thing for Spain as a whole. Later it says that authorship changed from being a hobby and was a profession. Spain having more professional authors helps their culture grown. Having more great Spanish writings improves their history because writings never die. 
 **********

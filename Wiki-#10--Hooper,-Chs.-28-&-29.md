@@ -20,3 +20,10 @@ I chose the quote from Chapter 29 because the rise of cinema was sort of a resur
 (Henry Boytim - @Hboytim14)
 “The intellectuals’ opposition to Franco meant that, throughout his dictatorship, he and his supporters harbored a deep suspicion of all things intellectual. Cultural per se became dangerous.” (P. 400)
 	I selected this quote as it serves the chapter well but also discusses Franco’s role in Spanish culture in a very direct way. This conversion of culture into an enemy of the state happens frequently in dictatorships, it seems Spain’s in no different in this regard. This is also not the first time we’ve seen intellectuals targeted in this class. Arts and artist have long been the target of cultural reformers, everywhere on earth. The story told later in the paragraph states that essentially several forms of media were swept under the rug during the regime. It is interesting that an entire generation of people missed out on the arts and other such related work, it an interesting mark to bear. It also speaks to much of the arts and cultural expression of the Spaniards after suppression, to see a cultural explosion after a dictatorship was a welcome change of pace. The new cultural, as a strange irony, was dangerous and experimental with the Spaniards really testing the fresh bounds of society. This is of course a direct push-back to the former years under Franco’s censored state. Even with the culture expanding and growing at a breakneck pace it ended up remarkable intact and distinctly Spanish.
+***********
+Jojo France @jfrance10
+
+"For the first time in Spain authors started to be seen as celebrities" (pg. 404)
+
+I chose this quote because it seems to show what Spain had come to. Post Franco things seemed to become more exciting for all people. Seeing authors as celebrities is such a good thing for Spain as a whole. Later it says that authorship changed from being a hobby and was a profession. Spain having more professional authors helps their culture grown. Havin more great Spanish writings improves their history because writings never die. 
+**********
